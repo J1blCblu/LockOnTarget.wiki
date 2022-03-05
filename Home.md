@@ -1,3 +1,0 @@
-# Lock On Target
-
-Description...
