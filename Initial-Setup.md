@@ -1,9 +1,6 @@
-# Initial Setup
 ## Setting up the plugin
 * **Engine plugin** - enable plugin in Edit/Plugins/LockOnTarget.
 * **Project plugin** - clone the repository to Project's Plugins folder. Generate project files and build Project.
-
-***
 
 ## Initial Character setup
 1. Add `LockOnTargetComponent` to your character.
@@ -26,8 +23,6 @@
 * Switching Target with axis input:
 
 ![image](https://user-images.githubusercontent.com/86853030/156900797-1fd8c551-cd9a-45f1-ae5e-3a5ec231189f.png)
-
-***
 
 ## Initial Targets setup
 1. Add `TargetingHelperComponent` to every **Target**.
