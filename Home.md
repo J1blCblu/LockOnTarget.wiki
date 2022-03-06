@@ -2,14 +2,14 @@
 Fast and Efficient plugin for Unreal Engine which gives the ability to capture the Target and follow it.   
 System consist of 2 components which can be extendent and customized in different ways via C++/BP.
 
-* **LockOnTargetComponent** - Main component which capture TargetingHelperComponent  
+* [**LockOnTargetComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-LockOnTarget-Configuration) - Main component which capture TargetingHelperComponent  
  and wraps the following systems:
     * Target storage.
     * Processing input.
-    * Delegating Target handling (find, switch, maintenance).
-    * Delegating Control/Owner rotation.
+    * [Delegating Target handling](https://github.com/J1blCblu/LockOnTarget/wiki/3.1-DefaultTargetHandler-Configuration) (find, switch, maintenance).
+    * [Delegating Control/Owner rotation](https://github.com/J1blCblu/LockOnTarget/wiki/3.2-Rotation-Modes).
 
-* **TargetingHelperComponent** - Captured by LockOnTarget component:
+* [**TargetingHelperComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/4.-TargetingHelper-Configuration) - Captured by LockOnTarget component:
     * Target specific storage.
     * Useful methods and delegates.
 
