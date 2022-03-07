@@ -19,8 +19,8 @@ If necessary add public dependency to Project build.cs. Build Project.
 * **Unreal Marketplace** - Download from Marketplace and `install` to specific Engine version. Enable plugin in editor.
 
 # Setup
-* [Initial setup](https://github.com/J1blCblu/LockOnTarget/wiki/Initial-Setup).
-* [Full setup](https://github.com/J1blCblu/LockOnTarget/wiki/Full-Setup).
+* [Initial setup](https://github.com/J1blCblu/LockOnTarget/wiki/1.-Initial-Setup).
+* [Full setup](https://github.com/J1blCblu/LockOnTarget/wiki/2.-Full-Setup).
 
 # License
 Source code of the plugin is licensed under MIT license, and other developers are encouraged to fork the repository,   
