@@ -1,22 +1,19 @@
 # LockOnTarget
-Fast and Efficient plugin for Unreal Engine which gives the ability to capture the Target and follow it.   
-System consist of 2 components which can be extendent and customized in different ways via C++/BP.
+Fast and Efficient plugin for Unreal Engine which gives the ability to capture the Target and follow it.  
+The system consist of 2 components which can be extendent and customized in different ways via C++/BP.
 
-* [**LockOnTargetComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-LockOnTarget-Configuration) - Main component which capture TargetingHelperComponent  
- and wraps the following systems:
-    * Target storage.
-    * Processing input.
-    * [Delegating Target handling](https://github.com/J1blCblu/LockOnTarget/wiki/3.1-DefaultTargetHandler-Configuration) (find, switch, maintenance).
-    * [Delegating Control/Owner rotation](https://github.com/J1blCblu/LockOnTarget/wiki/3.2-Rotation-Modes).
+* [**LockOnTargetComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-LockOnTarget-Configuration) - LockOnTargetComponent is a wrapper over the next systems:
+    * Target storage (TargetingHelperComponent and Socket). Synchronized with the server.
+    * Processing the input. Processed locally.
+    * [**TargetHandler**](https://github.com/J1blCblu/LockOnTarget/wiki/3.1-DefaultTargetHandler-Configuration) subobject - used for Target handling (find, switch, maintenance). Processed locally.
+    * [RotationMode](https://github.com/J1blCblu/LockOnTarget/wiki/3.2-Rotation-Modes) subobject - used to get the rotation for the Control/Owner rotation. Mostly processed locally.
 
-* [**TargetingHelperComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/4.-TargetingHelper-Configuration) - Captured by LockOnTarget component:
-    * Target specific storage.
-    * Useful methods and delegates.
+* [**TargetingHelperComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/4.-TargetingHelper-Configuration) - Used by the LockOnTargetComponent to capture and provide specific information about the Target.
 
 # Installation
-* **Source** - Clone [repository](https://github.com/J1blCblu/LockOnTarget) to Project's `Plugins` folder. 
-If necessary add public dependency to Project build.cs. Build Project.
-* **Unreal Marketplace** - Download from Marketplace and `install` to specific Engine version. Enable plugin in editor.
+* **Source** - Clone the [repository](https://github.com/J1blCblu/LockOnTarget) to the `Plugins` folder of the project.
+Optionally add the *LockOnTarget* dependency to the project.build.cs file. Generate project files and build the project.
+* **Unreal Marketplace** - Download from the [Marketplace](https://www.unrealengine.com/marketplace/en-US/product/lock-on-target) and `install` on a specific Engine version. `Enable` the plugin in the editor.
 
 # Setup
 * [Initial setup](https://github.com/J1blCblu/LockOnTarget/wiki/1.-Initial-Setup).
