@@ -2,13 +2,13 @@
 Fast and Efficient plugin for Unreal Engine which gives the ability to capture the Target and follow it.  
 The system consist of 2 components which can be extendent and customized in different ways via C++/BP.
 
-* [**LockOnTargetComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-LockOnTarget-Configuration) - gives the Owner(Player) an ability to find a Target and store it. Wraps next systems:
+* [**LockOnTargetComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/2.-LockOnTargetComponent-Overview) - gives the Owner(Player) an ability to find a Target and store it. Wraps next systems:
     * Target storage (*TargetingHelperComponent* and *Socket*). Synchronized with the server.
     * Processing the input. Processed locally.
-    * [**TargetHandler**](https://github.com/J1blCblu/LockOnTarget/wiki/3.1-DefaultTargetHandler-Configuration) subobject - used for Target handling (find, maintenance). Processed locally.
+    * [**TargetHandler**](https://github.com/J1blCblu/LockOnTarget/wiki/2.2-Default-Target-Handler) subobject - used for Target handling (find, maintenance). Processed locally.
     * Modules - piece of functionality that can be dynamically added/removed.
 
-* [**TargetingHelperComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/4.-TargetingHelper-Configuration) - Represents the Target that the *LockOnTargetComponent* can capture in addition to a specified *Socket*. Has all component's benefits and acts like a Target specific storage.
+* [**TargetingHelperComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-TargetingHelperComponent-Overview) - Represents the Target that the *LockOnTargetComponent* can capture in addition to a specified *Socket*. Has all component's benefits and acts like a Target specific storage.
 
 # Installation
 * **Source** - Clone the [repository](https://github.com/J1blCblu/LockOnTarget) to the `Plugins` folder of the project.
