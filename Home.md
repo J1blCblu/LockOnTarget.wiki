@@ -17,7 +17,6 @@ Optionally add the *LockOnTarget* dependency to the project.build.cs file. Gener
 
 # Setup
 * [Initial setup](https://github.com/J1blCblu/LockOnTarget/wiki/1.-Initial-Setup).
-* [Full setup](https://github.com/J1blCblu/LockOnTarget/wiki/2.-Full-Setup).
 * [Updates](https://github.com/J1blCblu/LockOnTarget/releases).
 
 # License
