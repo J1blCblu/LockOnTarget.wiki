@@ -6,7 +6,7 @@ The system consist of 2 components which can be extendent and customized in diff
     * Target storage (*TargetingHelperComponent* and *Socket*). Synchronized with the server.
     * Processing the input. Processed locally.
     * [**TargetHandler**](https://github.com/J1blCblu/LockOnTarget/wiki/3.1-DefaultTargetHandler-Configuration) subobject - used for Target handling (find, maintenance). Processed locally.
-    * [Modules]() - piece of functionality that can be dynamically added/removed.
+    * Modules - piece of functionality that can be dynamically added/removed.
 
 * [**TargetingHelperComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/4.-TargetingHelper-Configuration) - Represents the Target that the *LockOnTargetComponent* can capture in addition to a specified *Socket*. Has all component's benefits and acts like a Target specific storage.
 
