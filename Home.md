@@ -3,7 +3,7 @@ Fast and efficient plugin for Unreal Engine which gives the ability to find and 
 
 * [**LockOnTargetComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/2.-LockOnTargetComponent-Overview) - gives the locally controlled AActor the ability to find and store the Target along with the Socket. The Target can be controlled directly by the component or through an optional TargetHandler. The component may contain a set of optional Modules, which can be used to add custom cosmetic features.
 
-* [**TargetingHelperComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-TargetingHelperComponent-Overview) - Represents a Target that *LockOnTargetComponent* can capture in conjunction with a Socket. It is kind of a dumping ground for anything LockOnTarget subsystems may need.
+* [**TargetComponent**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-TargetComponent-Overview) - Represents a Target that *LockOnTargetComponent* can capture in conjunction with a Socket. It is kind of a dumping ground for anything LockOnTarget subsystems may need.
 
 # Installation
 
