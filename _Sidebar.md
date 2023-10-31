@@ -1,4 +1,4 @@
-# Table Of Content
+# Table of Contents
 
 * [**Core Concepts**](https://github.com/J1blCblu/LockOnTarget/wiki/0.-Core-Concepts)
 
