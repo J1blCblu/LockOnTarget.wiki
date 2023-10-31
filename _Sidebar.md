@@ -2,11 +2,11 @@
 
 * [**Core Concepts**](https://github.com/J1blCblu/LockOnTarget/wiki/0.-Core-Concepts)
 
-## Getting Started
+#### Getting Started
 
 * [**Initial Setup**](https://github.com/J1blCblu/LockOnTarget/wiki/1.-Initial-Setup)
 
-## Overview
+#### Overview
 
 * [**Lock On Target Component**](https://github.com/J1blCblu/LockOnTarget/wiki/2.-LockOnTargetComponent-Overview)
     * [**Player Input**](https://github.com/J1blCblu/LockOnTarget/wiki/2.1-Player-Input-Overview)
@@ -15,7 +15,7 @@
 
 * [**Target Component**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-TargetComponent-Overview)
 
-## Developer
+#### Developer
 
 * [**Gameplay Debugger**](https://github.com/J1blCblu/LockOnTarget/wiki/4.-Gameplay-Debugger-Overview)
 * [**Networking**](https://github.com/J1blCblu/LockOnTarget/wiki/5.-Networking-Overview)
