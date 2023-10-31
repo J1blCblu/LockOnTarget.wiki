@@ -13,11 +13,8 @@
 * [**Target Component**](https://github.com/J1blCblu/LockOnTarget/wiki/3.-TargetComponent-Overview)
 
 * Developer
-
     * [**Gameplay Debugger**](https://github.com/J1blCblu/LockOnTarget/wiki/4.-Gameplay-Debugger-Overview)
-
     * [**Networking**](https://github.com/J1blCblu/LockOnTarget/wiki/5.-Networking-Overview)
-
     * [**Profiling**](https://github.com/J1blCblu/LockOnTarget/wiki/6.-Profiling)
 
 * [**Frequently Asked Questions (FAQs)**](https://github.com/J1blCblu/LockOnTarget/wiki/Frequently-Asked-Questions-(FAQs))
