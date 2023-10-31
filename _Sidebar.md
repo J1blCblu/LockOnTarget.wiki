@@ -1,9 +1,8 @@
 # Table of Contents
 
-* [**Core Concepts**](https://github.com/J1blCblu/LockOnTarget/wiki/0.-Core-Concepts)
-
 ### Getting Started
 
+* [**Core Concepts**](https://github.com/J1blCblu/LockOnTarget/wiki/0.-Core-Concepts)
 * [**Initial Setup**](https://github.com/J1blCblu/LockOnTarget/wiki/1.-Initial-Setup)
 
 ### Overview
