@@ -124,8 +124,9 @@ void ADemoCharacter::Look(const FInputActionValue& Value)
 If you're using `UPawnRotationExtension` to orient the Character you might want to toggle `UCharacterMovementComponent::bOrientRotationToMovement`.
 
 ```c++
-/***************************************************/
-//.h
+/***************************************************
+ * .h
+ */
 
 //Add the following methods in your class declaration.
 UFUNCTION()
@@ -135,8 +136,9 @@ UFUNCTION()
 void OnTargetUnlocked(class UTargetComponent* Target, FName Socket);
 
 
-/***************************************************/
-//.cpp
+/***************************************************
+ * .cpp
+ */
 
 void ADemoCharacter::BeginPlay()
 {
