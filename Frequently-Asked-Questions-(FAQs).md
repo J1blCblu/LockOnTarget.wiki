@@ -21,23 +21,23 @@ The plugin uses soft references and loads all assets on demand. But, for some re
 
 
 
-### How to clear/release a captured Target.
+### How to clear/release the captured Target.
 
 
 
-### How to manually capture a Target.
+### How to manually capture the Target.
 
 
 
-### How to add custom Target rejection logic.
+### How to add a custom Target rejection logic.
 
 
 
-### How to add custom Widget to Target.
+### How to add a custom Widget to the Target.
 
 
 
-### How to disable/freeze camera rotation.
+### How to disable/freeze a camera rotation.
 
 
 
