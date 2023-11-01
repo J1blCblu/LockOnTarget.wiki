@@ -79,7 +79,7 @@ ADemoCharacter::ADemoCharacter()
 {
 	Target = CreateDefaultSubobject<UTargetComponent>(TEXT("Target"));
 	Target->SetAssociatedComponent(GetMesh()); //Set associated component, which is used for Socket lookup, attachment, etc.
-	Target->SetDefaultSocket(TEXT("spine_05")); //Change the default Socket on 0 index.
+	Target->SetDefaultSocket(TEXT("spine_05")); //Change the default Socket.
 
 	LockOnTarget = CreateDefaultSubobject<ULockOnTargetComponent>(TEXT("LockOnTarget"));
 
