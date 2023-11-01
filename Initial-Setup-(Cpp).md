@@ -125,8 +125,10 @@ If you're using `UPawnRotationExtension` to orient the Character you might want 
 
 ```c++
 //Add the following methods in your class declaration.
-void OnTargetLocked(UTargetComponent* Target, FName Socket);
-void OnTargetUnlocked(UTargetComponent* Target, FName Socket);
+UFUNCTION()
+void OnTargetLocked(class UTargetComponent* Target, FName Socket);
+UFUNCTION()
+void OnTargetUnlocked(class UTargetComponent* Target, FName Socket);
 
 
 void ADemoCharacter::BeginPlay()
@@ -137,12 +139,12 @@ void ADemoCharacter::BeginPlay()
 	LockOnTarget->OnTargetUnlocked.AddDynamic(this, &ThisClass::OnTargetUnlocked);
 }
 
-void ADemoCharacter::OnTargetLocked(class UTargetComponent* Target, FName Socket)
+void ADemoCharacter::OnTargetLocked(UTargetComponent* Target, FName Socket)
 {
 	GetCharacterMovement()->bOrientRotationToMovement = false;
 }
 
-void ADemoCharacter::OnTargetUnlocked(class UTargetComponent* Target, FName Socket)
+void ADemoCharacter::OnTargetUnlocked(UTargetComponent* Target, FName Socket)
 {
 	GetCharacterMovement()->bOrientRotationToMovement = true;
 }
