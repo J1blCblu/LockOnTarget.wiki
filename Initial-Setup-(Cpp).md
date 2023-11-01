@@ -31,9 +31,13 @@ public class LockOnTargetDemo : ModuleRules
 
 ## Construction
 
-Your Character `.h` file:
+Although the example will show how to create **LockOnTargetComponent** and **TargetComponent** in the same class, you are not required to do so.
 
 ```c++
+//YourCharacter.h
+
+#pragma once
+
 #include "CoreMinimal.h"
 #include "GameFramework/Character.h"
 #include "DemoCharacter.generated.h"
@@ -60,9 +64,9 @@ public:
 
 ```
 
-Your Character `.cpp` file:
-
 ```c++
+//YourCharacter.cpp
+
 #include "DemoCharacter.h"
 
 //Related headers.
