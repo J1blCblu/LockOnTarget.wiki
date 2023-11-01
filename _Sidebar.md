@@ -4,6 +4,7 @@
 
 * [**Core Concepts**](https://github.com/J1blCblu/LockOnTarget/wiki/0.-Core-Concepts)
 * [**Initial Setup**](https://github.com/J1blCblu/LockOnTarget/wiki/1.-Initial-Setup)
+* [**Initial Setup (C++)**](https://github.com/J1blCblu/LockOnTarget/wiki/Initial-Setup-(Cpp))
 
 ### Overview
 
