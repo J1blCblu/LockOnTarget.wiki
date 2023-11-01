@@ -66,4 +66,4 @@ Some users may not like the auto finding feature, and you can disable this featu
 
 **LockOnTargetComponent** by default only stores a single Target for performance reasons. However, you can retrieve multiple Targets by requesting a detailed response from **WeightedTargetHandler** and store the result somewhere.
 
-*Refer [here](../2.2-Weighted-Target-Handler#detailed-response) for additional info.*
+*Refer [here](https://github.com/J1blCblu/LockOnTarget/wiki/2.2-Weighted-Target-Handler#detailed-response) for additional info.*
