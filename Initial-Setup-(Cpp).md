@@ -87,7 +87,7 @@ ADemoCharacter::ADemoCharacter()
 	auto* MyTargetHandler = CreateDefaultSubobject<UWeightedTargetHandler>(TEXT("TargetHandler"));
 	LockOnTarget->SetDefaultTargetHandler(MyTargetHandler); //Use SetTargetHandlerByClass<>() in runtime.
 
-	//Although you can setup extensions in the constructor, it's recommended to setup in a Blueprint subclass to keep dependencies as low as possible.
+	//Although you can setup extensions in the constructor, it's recommended to setup them in a Blueprint subclass to keep dependencies as low as possible.
 	auto* WidgetExtension = CreateDefaultSubobject<UWidgetExtension>(TEXT("WidgetExtension"));
 	LockOnTarget->AddDefaultExtension(WidgetExtension); //Use AddExtensionByClass<T>() in runtime.
 }
