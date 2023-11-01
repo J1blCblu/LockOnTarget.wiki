@@ -128,13 +128,11 @@ If you're using `UPawnRotationExtension` to orient the Character you might want 
  * .h
  */
 
-//Add the following methods in your class declaration.
 UFUNCTION()
 void OnTargetLocked(class UTargetComponent* Target, FName Socket);
 
 UFUNCTION()
 void OnTargetUnlocked(class UTargetComponent* Target, FName Socket);
-
 
 /***************************************************
  * .cpp
